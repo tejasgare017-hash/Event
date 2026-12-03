@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@600;700;800&family=Source+Code+Pro:wght@500;600&display=swap');
+
+:root {
+  font-family: 'Instrument Sans', sans-serif;
+  color: #111827;
+  --ink: #111827;
+  --muted: #475569;
+  --line: #e2e8f0;
+  --purple: #6d5ef8;
+  --paper: #fff;
+  --canvas: #f8fafc;
+  --green: #10b981;
+}
+
+body { background: #f8fafc; }
+.topbar { position: sticky; top: 0; padding-inline: max(24px, calc((100vw - 1200px) / 2)); border-color: #e2e8f0; }
+.mobile-toggle { display: none; }
+.brand, .section-heading h1, .section-heading h2, .registrations-page h2, .event-title, .art-title, .detail-art h2, .detail-body h2, .empty-state h3 { font-family: 'Mulish', sans-serif; }
+.brand-mark { background: #6d5ef8; color: #fff; }
+.brand-accent { color: #6d5ef8; }
+.nav-link.active { color: #6d5ef8; }
+.nav-link.active:after { background: #6d5ef8; }
+.nav-count { background: #f3eeff; color: #2600a1; }
+.main-content { max-width: 1200px; }
+.breadcrumb { color: #64748b; }
+.events-section { padding-top: 40px; }
+.section-heading { align-items: center; }
+.section-heading h1 { max-width: 680px; margin: 10px 0 5px; font-size: clamp(28px, 4vw, 40px); line-height: 1.2; letter-spacing: -.5px; color: #111827; }
+.section-heading h2, .registrations-page h2 { color: #111827; letter-spacing: -.25px; }
+.eyebrow, .eyebrow-dot { color: #6d5ef8; }
+.eyebrow-dot { background: #6d5ef8; }
+.section-heading p { color: #475569; }
+.event-count span { color: #111827; font-family: 'Source Code Pro', monospace; }
+.toolbar { align-items: center; }
+.filter-chip { border-color: #e2e8f0; background: #fff; color: #475569; border-radius: 9999px; font-size: 12px; }
+.filter-chip:hover { border-color: #6d5ef8; color: #6d5ef8; }
+.filter-chip.selected { background: #6d5ef8; border-color: #6d5ef8; color: #fff; }
+.search-box { height: 42px; width: min(100%, 300px); border-color: #cbd5e1; border-radius: 8px; }
+.search-box input { font-size: 14px; }
+.event-grid { gap: 24px; }
+.event-card { border-color: #e2e8f0; border-radius: 12px; box-shadow: 0 1px 3px #0f172a0b; }
+.event-card:hover { border-color: #c4b5fd; box-shadow: 0 6px 18px #0f172a12; }
+.event-art { height: 176px; }
+.event-card-content { padding: 18px; }
+.event-title { color: #111827; }
+.status-label { color: #047857; }
+.registered-mark { color: #047857; }
+.primary-button { background: #6d5ef8; border-radius: 8px; font-size: 14px; }
+.primary-button:hover:not(:disabled) { background: #5543df; }
+.secondary-button { border-radius: 8px; font-size: 13px; }
+.registrations-page { min-height: 560px; }
+.registration-list { display: flex; flex-direction: column; gap: 16px; }
+.registration-row { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; border: 1px solid #e2e8f0; border-radius: 12px; background: #fff; text-align: left; transition: border-color 150ms ease-out; }
+.registration-row:hover { border-color: #6d5ef8; }
+.registration-event { display: grid; gap: 6px; min-width: 0; }
+.registration-event strong { color: #111827; font: 600 16px/24px 'Instrument Sans', sans-serif; }
+.registration-event > span { color: #475569; font-size: 14px; }
+.registered-mark { flex: none; }
+.empty-state { border-color: #cbd5e1; background: #fff; border-radius: 12px; }
+.empty-icon { color: #6d5ef8; background: #f3eeff; }
+.footer { border-color: #e2e8f0; }
+.footer-brand, .text-button { color: #6d5ef8; }
+.detail-modal { border-radius: 12px; }
+.detail-facts { color: #475569; }
+.detail-facts svg { color: #6d5ef8; }
+.loading-state { color: #475569; }
+.modal-backdrop { background: #11182780; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid #6d5ef8; outline-offset: 3px; }
+
+@media (max-width: 800px) {
+  .topbar { padding-inline: 22px; }
+}
+
+@media (max-width: 600px) {
+  .mobile-toggle { display: grid; }
+  .section-heading h1 { font-size: 28px; }
+  .section-heading { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .event-count { padding: 0; }
+  .registration-row { align-items: flex-start; flex-direction: column; padding: 18px; }
+  .registered-mark { margin-top: 2px; }
+  .search-box { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
